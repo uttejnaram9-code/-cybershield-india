@@ -1,0 +1,487 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyberShield India — Cyber Crime Legal Assistant</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6d15c12af790a2f5===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'light-primary': '#00142F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F294A',
+        'light-on-primary-container': '#EBF1FF',
+        'light-secondary': '#565F6E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D8E0F2',
+        'light-on-secondary-container': '#141C29',
+        'light-tertiary': '#230F00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#402100',
+        'light-on-tertiary-container': '#FFDCC0',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9FC',
+        'light-on-background': '#1B1B1E',
+        'light-surface': '#FAF9FC',
+        'light-surface-dim': '#DBD9DD',
+        'light-surface-bright': '#FAF9FC',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F6',
+        'light-surface-container': '#EFEDF1',
+        'light-surface-container-high': '#E9E7EB',
+        'light-surface-container-highest': '#E3E2E5',
+        'light-on-surface': '#1B1B1E',
+        'light-surface-variant': '#E0E2EB',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#C4C6CF',
+        'light-inverse-surface': '#2F3033',
+        'light-inverse-on-surface': '#F2F0F3',
+        'light-inverse-primary': '#B0C8F1',
+        'dark-primary': '#B0C8F1',
+        'dark-on-primary': '#183152',
+        'dark-primary-container': '#0F294A',
+        'dark-on-primary-container': '#EBF1FF',
+        'dark-secondary': '#BEC7D9',
+        'dark-on-secondary': '#28313F',
+        'dark-secondary-container': '#3F4756',
+        'dark-on-secondary-container': '#DBE3F5',
+        'dark-tertiary': '#F2BC8B',
+        'dark-on-tertiary': '#492904',
+        'dark-tertiary-container': '#402100',
+        'dark-on-tertiary-container': '#FFDCC0',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121316',
+        'dark-on-background': '#E3E2E5',
+        'dark-surface': '#121316',
+        'dark-surface-dim': '#121316',
+        'dark-surface-bright': '#38393C',
+        'dark-surface-container-lowest': '#0D0E11',
+        'dark-surface-container-low': '#1B1B1E',
+        'dark-surface-container': '#1F2022',
+        'dark-surface-container-high': '#292A2D',
+        'dark-surface-container-highest': '#343537',
+        'dark-on-surface': '#E3E2E5',
+        'dark-surface-variant': '#44474E',
+        'dark-on-surface-variant': '#C4C6CF',
+        'dark-outline': '#8E9199',
+        'dark-outline-variant': '#44474E',
+        'dark-inverse-surface': '#E3E2E5',
+        'dark-inverse-on-surface': '#2F3033',
+        'dark-inverse-primary': '#485F83',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Red Hat Text"', 'sans-serif'],
+        'body': ['"Radio Canada Big"', 'sans-serif'],
+        'label': ['"Radio Canada Big"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@500;600;700&amp;family=Radio+Canada+Big:wght@400;500;600&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Top Dark-Navy Application Header -->
+    <header class="bg-light-primary text-light-on-primary border-b border-light-primary-container sticky top-0 z-20">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-9 h-9 rounded bg-light-primary-container flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-headline-md text-light-on-primary-container" aria-hidden="true">shield_lock</span>
+          </div>
+          <div>
+            <h1 class="font-headline text-title-md text-light-on-primary" data-design-text-token="title-md">CyberShield India</h1>
+            <p class="font-body text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">Cyber Crime Legal Assistant</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container">
+            <span class="font-mono text-label-sm" data-design-text-token="label-sm">IT Act 2000 • BNS 2023</span>
+          </span>
+          <a href="tel:1930" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-error text-light-on-error font-mono text-label-sm">
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">call</span>
+            <span data-design-text-token="label-sm">Helpline 1930</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Split-Screen Dashboard Layout -->
+    <main class="flex-1 grid grid-cols-1 lg:grid-cols-12">
+
+      <!-- Left Panel: Dark-Navy Intake Sidebar -->
+      <aside class="lg:col-span-5 bg-light-primary-container text-light-on-primary-container p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 class="font-headline text-headline-lg text-light-on-primary" data-design-text-token="headline-lg">Incident Intake &amp; Legal Mapping</h2>
+          <p class="font-body text-body-md text-light-on-primary-container text-pretty" data-design-text-token="body-md">
+            Select your cyber incident category and describe what happened to identify applicable IT Act 2000 and BNS 2023 sections.
+          </p>
+        </div>
+
+        <!-- Slate-White Intake Card -->
+        <form id="incident-form" class="bg-light-surface-container-lowest text-light-on-surface rounded-md border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-lg" onsubmit="return false;">
+          <!-- Incident Type Dropdown -->
+          <label data-component-id="input-field-select" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Incident Type</span>
+            <select id="incident-type" name="incidentType" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option value="financial">Financial / UPI Fraud</option>
+              <option value="social">Social Media Hacking</option>
+              <option value="identity">Identity Theft</option>
+              <option value="blackmail">Online Blackmail / Sextortion</option>
+            </select>
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Determines statutory sections, evidence list, and reporting track</span>
+          </label>
+
+          <!-- Large Text Area: Describe What Happened -->
+          <label data-component-id="input-field-textarea" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Describe What Happened</span>
+            <textarea id="incident-description" name="incidentDescription" rows="7" placeholder="Include date, time, platform or UPI app used, amount lost (if any), and how the perpetrator contacted you..." class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary resize-y">Received a fake KYC update call claiming my bank account would be blocked. I was asked to approve a ₹24,500 UPI collect request on Google Pay, and the amount was debited immediately.</textarea>
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Do not enter your PIN, OTP, or Aadhaar number here</span>
+          </label>
+
+          <!-- Prominent Primary Button: Analyze Legal Sections -->
+          <button id="analyze-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary px-gutter-lg py-gutter-md rounded transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">gavel</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Analyze Legal Sections</span>
+          </button>
+        </form>
+
+        <!-- Trust & Jurisdiction Footer Note in Left Panel -->
+        <div class="flex items-start gap-gutter-sm text-light-on-primary-container">
+          <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">verified_user</span>
+          <p class="font-body text-label-sm text-pretty" data-design-text-token="label-sm">
+            Guidance aligns with the Information Technology Act, 2000, Bharatiya Nyaya Sanhita (BNS), 2023, and MHA National Cyber Crime Reporting Portal (cybercrime.gov.in).
+          </p>
+        </div>
+      </aside>
+
+      <!-- Right Panel: Slate-White Output Dashboard -->
+      <section class="lg:col-span-7 bg-light-surface p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-lg">
+
+        <!-- 1) High-Visibility Red/Amber 'Golden Hour 1930 Helpline Alert' Banner -->
+        <div id="golden-hour-banner" role="region" aria-label="Golden Hour 1930 Helpline Alert" data-component-id="banner-with-action" data-component-type="banner" data-component-variant="with-action" class="bg-warning-container border border-light-error rounded-md p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+          <div class="flex items-start gap-gutter-md">
+            <div class="w-10 h-10 rounded bg-light-error-container flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-headline-lg text-light-error" aria-hidden="true">emergency</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <h2 class="font-headline text-headline-md text-light-on-error-container" data-design-text-token="headline-md">Golden Hour 1930 Helpline Alert</h2>
+                <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-error text-light-on-error">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">Immediate Action</span>
+                </span>
+              </div>
+              <p id="banner-copy" class="font-body text-body-md text-on-warning-container text-pretty" data-design-text-token="body-md">
+                Call <span class="font-mono text-mono-md">1930</span> within the first 2 hours of financial fraud so the Cyber Cell can freeze the beneficiary account before funds are siphoned off.
+              </p>
+            </div>
+          </div>
+          <a href="tel:1930" class="inline-flex items-center justify-center gap-gutter-xs bg-light-error text-light-on-error hover:opacity-95 px-gutter-md py-gutter-sm rounded font-label text-label-lg shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">phone_in_talk</span>
+            <span data-design-text-token="label-lg">Call 1930</span>
+          </a>
+        </div>
+
+        <!-- 2) Applicable Laws Cards (IT Act 2000 & BNS 2023) -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">balance</span>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Applicable Laws</h2>
+            </div>
+            <span id="laws-category-pill" class="font-mono text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container" data-design-text-token="label-sm">
+              Financial / UPI Fraud
+            </span>
+          </header>
+
+          <div id="laws-grid" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md items-stretch">
+            <!-- Populated by script & initial HTML -->
+            <div class="h-full rounded border border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">IT Act 2000 • Sec. 66C</span>
+                <span class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container" data-design-text-token="label-sm">Identity Theft</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+                Fraudulent or dishonest use of another person’s electronic signature, password, UPI PIN, or unique identification feature.
+              </p>
+            </div>
+
+            <div class="h-full rounded border border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">IT Act 2000 • Sec. 66D</span>
+                <span class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container" data-design-text-token="label-sm">Impersonation</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+                Cheating by personation using any communication device or computer resource (fake bank/KYC calls or spoofed links).
+              </p>
+            </div>
+
+            <div class="h-full rounded border border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">BNS 2023 • Sec. 318(4)</span>
+                <span class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container" data-design-text-token="label-sm">Cheating</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+                Cheating and dishonestly inducing delivery of property or money (replaces IPC Section 420; punishable up to 7 years).
+              </p>
+            </div>
+
+            <div class="h-full rounded border border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">BNS 2023 • Sec. 319(2)</span>
+                <span class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container" data-design-text-token="label-sm">Personation</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+                Cheating by pretending to be a bank official, government representative, or trusted contact.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Bottom Row: 3) Mandatory Evidence Checklist & 4) Step-by-Step Filing Action Plan -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+
+          <!-- 3) Mandatory Evidence Checklist -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">fact_check</span>
+                <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Mandatory Evidence Checklist</h2>
+              </header>
+
+              <ul id="evidence-list" class="list-disc pl-gutter-lg flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface">
+                <li class="text-pretty" data-design-text-token="body-md">12-digit UTR / UPI reference number, exact date, time, and debited amount.</li>
+                <li class="text-pretty" data-design-text-token="body-md">Unedited screenshots of the UPI payment screen, bank SMS debit alert, and scammer chat.</li>
+                <li class="text-pretty" data-design-text-token="body-md">Beneficiary UPI ID, bank account number, phone number, or phishing URL.</li>
+                <li class="text-pretty" data-design-text-token="body-md">Bank account statement PDF covering the disputed transaction date.</li>
+              </ul>
+            </div>
+
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span id="copy-feedback" class="font-body text-label-sm text-success hidden" data-design-text-token="label-sm">Checklist copied</span>
+              <button id="copy-checklist-btn" type="button" class="ml-auto inline-flex items-center gap-gutter-xs text-light-primary font-label text-label-lg hover:underline">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
+                <span data-design-text-token="label-lg">Copy Checklist</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- 4) Step-by-Step Filing Action Plan -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+            <header class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">assignment_turned_in</span>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Step-by-Step Filing Action Plan</h2>
+            </header>
+
+            <ol id="action-plan-list" class="flex flex-col gap-gutter-md">
+              <li class="flex items-start gap-gutter-sm">
+                <span class="w-6 h-6 rounded-full bg-light-primary text-light-on-primary font-mono text-label-sm flex items-center justify-center shrink-0" data-design-text-token="label-sm">1</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Call 1930 Immediately</span>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Report the UTR number and recipient details to place an immediate lien on the fraudster’s account.</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="w-6 h-6 rounded-full bg-light-primary text-light-on-primary font-mono text-label-sm flex items-center justify-center shrink-0" data-design-text-token="label-sm">2</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Alert Your Bank &amp; UPI App</span>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Log a formal unauthorized-transaction dispute within 24 hours per RBI guidelines.</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="w-6 h-6 rounded-full bg-light-primary text-light-on-primary font-mono text-label-sm flex items-center justify-center shrink-0" data-design-text-token="label-sm">3</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">File at cybercrime.gov.in</span>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Submit your complaint under Financial Fraud, upload all evidence, and save the NCRP acknowledgement.</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="w-6 h-6 rounded-full bg-light-primary text-light-on-primary font-mono text-label-sm flex items-center justify-center shrink-0" data-design-text-token="label-sm">4</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Visit Local Cyber Cell for FIR</span>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Present your NCRP acknowledgement and printed evidence to register an FIR under IT Act 2000 &amp; BNS 2023.</p>
+                </div>
+              </li>
+            </ol>
+          </article>
+
+        </div>
+      </section>
+    </main>
+  </div>
+
+   <script>
+    (function () {
+      const analyzeBtn = document.getElementById("analyze-btn");
+      const incidentTypeEl = document.getElementById("incident-type");
+      const descriptionEl = document.getElementById("incident-description");
+
+      const bannerCopyEl = document.getElementById("banner-copy");
+      const categoryPillEl = document.getElementById("laws-category-pill");
+      const lawsGridEl = document.getElementById("laws-grid");
+      const evidenceListEl = document.getElementById("evidence-list");
+      const actionPlanListEl = document.getElementById("action-plan-list");
+      const copyBtn = document.getElementById("copy-checklist-btn");
+      const copyFeedback = document.getElementById("copy-feedback");
+
+      // Copy Checklist Button
+      copyBtn.addEventListener("click", () => {
+        const items = Array.from(evidenceListEl.querySelectorAll("li")).map(li => "• " + li.textContent).join("\n");
+        navigator.clipboard.writeText(items);
+        copyFeedback.classList.remove("hidden");
+        setTimeout(() => copyFeedback.classList.add("hidden"), 2500);
+      });
+
+      // Connect "Analyze Legal Sections" Button to FastAPI (/analyze)
+      analyzeBtn.addEventListener("click", async () => {
+        const story = descriptionEl.value.trim();
+        const categoryText = incidentTypeEl.options[incidentTypeEl.selectedIndex].text;
+
+        if (!story) {
+          alert("Please describe what happened first.");
+          return;
+        }
+
+        // Show loading state on button
+        const originalBtnHTML = analyzeBtn.innerHTML;
+        analyzeBtn.disabled = true;
+        analyzeBtn.innerHTML = `<span class="font-label text-label-lg">Analyzing Indian Cyber Laws...</span>`;
+
+        try {
+          // Send POST request to FastAPI backend
+          const response = await fetch("/analyze", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              category: categoryText,
+              story: story
+            })
+          });
+
+          if (!response.ok) throw new Error("Server error");
+          const data = await response.json();
+
+          // 1. Update Category Pill & Golden Hour Banner
+          categoryPillEl.textContent = categoryText;
+          bannerCopyEl.textContent = data.golden_hour_alert;
+
+          // 2. Render Applicable Laws (IT Act + BNS)
+          lawsGridEl.innerHTML = data.applicable_laws.map(law => `
+            <div class="h-full rounded border border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span class="font-mono text-mono-md text-light-primary">${law.code}</span>
+                <span class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container">${law.tag}</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface text-pretty">${law.description}</p>
+            </div>
+          `).join("");
+
+          // 3. Render Mandatory Evidence Checklist
+          evidenceListEl.innerHTML = data.required_documents.map(doc => `
+            <li class="text-pretty">${doc}</li>
+          `).join("");
+
+          // 4. Render Step-by-Step Filing Action Plan
+          actionPlanListEl.innerHTML = data.action_steps.map((step, index) => `
+            <li class="flex items-start gap-gutter-sm">
+              <span class="w-6 h-6 rounded-full bg-light-primary text-light-on-primary font-mono text-label-sm flex items-center justify-center shrink-0">${index + 1}</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-light-on-surface">${step.title}</span>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty">${step.description}</p>
+              </div>
+            </li>
+          `).join("");
+
+        } catch (err) {
+          alert("Could not connect to AI backend. Check your API key or server logs.");
+          console.error(err);
+        } finally {
+          analyzeBtn.disabled = false;
+          analyzeBtn.innerHTML = originalBtnHTML;
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

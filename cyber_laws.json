@@ -1,0 +1,62 @@
+[
+  {
+    "id": "upi_otp_fraud",
+    "category": "Financial / UPI Fraud",
+    "urgency": "golden_hour_financial",
+    "it_act_section": "IT Act Section 66D (Cheating by personation using computer resource)",
+    "bns_section": "BNS Section 318(4) (Cheating — formerly IPC 420)",
+    "summary": "Covers unauthorized UPI transfers, fake bank KYC update calls, phishing links, OTP scams, and fraudulent QR code payment requests.",
+    "golden_hour_action": "CRITICAL GOLDEN HOUR: Call 1930 immediately within 2 hours of financial fraud so the Cyber Cell can place a lien freeze on the beneficiary bank account before funds are withdrawn.",
+    "required_documents": [
+      "12-digit UTR / UPI Transaction Reference Number, exact date, time, and amount",
+      "Bank account statement PDF showing the unauthorized debit",
+      "Unedited screenshots of the UPI payment screen, bank SMS alert, and scammer chat",
+      "1930 Cyber Helpline acknowledgment receipt"
+    ]
+  },
+  {
+    "id": "social_media_hack",
+    "category": "Social Media Hacking",
+    "urgency": "standard_reporting",
+    "it_act_section": "IT Act Section 43 & Section 66 (Unauthorized Access) + Section 66C",
+    "bns_section": "BNS Section 319(2) (Cheating by personation)",
+    "summary": "Covers hacked Instagram, WhatsApp, Facebook, or email accounts where attackers lock out the owner or message contacts asking for money.",
+    "golden_hour_action": "Warn your contacts immediately not to send money, reset passwords with Two-Factor Authentication (2FA), and report the compromised URL at cybercrime.gov.in.",
+    "required_documents": [
+      "Exact URL or handle of the compromised social media account",
+      "Screenshots of unauthorized posts, login alerts, or money requests sent to friends",
+      "Registered email ID and mobile number linked to the hacked account",
+      "Government ID proof (Aadhaar / PAN)"
+    ]
+  },
+  {
+    "id": "identity_theft",
+    "category": "Identity Theft",
+    "urgency": "standard_reporting",
+    "it_act_section": "IT Act Section 66C (Punishment for identity theft) & Section 66D",
+    "bns_section": "BNS Section 319(2) (Cheating by personation) & Section 336 (Forgery)",
+    "summary": "Covers stolen Aadhaar/PAN details, fake SIM cards issued in victim's name, fraudulent loans taken using victim's KYC, or fake profiles impersonating the victim.",
+    "golden_hour_action": "Check your CIBIL credit report and TAFCOP portal (tafcop.sancharsaathi.gov.in) for unauthorized loans or SIMs, and file an identity theft report at cybercrime.gov.in.",
+    "required_documents": [
+      "Copy of CIBIL report or loan sanction message showing unauthorized KYC usage",
+      "Screenshots or URL of fake impersonation profile",
+      "Copy of Aadhaar/PAN (masked where appropriate) proving original identity",
+      "Written complaint copy submitted to bank/NBFC or telecom provider"
+    ]
+  },
+  {
+    "id": "sextortion_blackmail",
+    "category": "Online Blackmail / Sextortion",
+    "urgency": "urgent_privacy",
+    "it_act_section": "IT Act Section 66E (Violation of privacy) & Section 67 / 67A",
+    "bns_section": "BNS Section 308 (Extortion) & Section 77 (Voyeurism)",
+    "summary": "Covers video-call sextortion, threats to leak private or morphed photos/videos, and online blackmail demands for money.",
+    "golden_hour_action": "DO NOT pay any money (paying leads to repeated extortion). Preserve chat/call screenshots, lock social media privacy settings, and file a complaint on cybercrime.gov.in.",
+    "required_documents": [
+      "Screenshots of blackmail threats, caller phone numbers, or social media handles",
+      "UPI ID, QR code, or bank details demanded by the extortionist",
+      "URLs or screen recordings where private/morphed content was threatened to be shared",
+      "Government ID proof for Cyber Cell verification"
+    ]
+  }
+]
