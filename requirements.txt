@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+chromadb
+google-genai
+pydantic
+python-dotenv
+pysqlite3-binary
